@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-My B.Tech CSE coursework at Amrita Vishwa Vidyapeetham, Chennai: DSA, DAA, OOP, machine learning labs and project, and coding practice sheets.
+This is my B.Tech CSE coursework at Amrita Vishwa Vidyapeetham, Chennai: DSA, DAA, OOP, machine learning labs and project, and coding practice sheets.
 
 <p align="center">
   <picture>
@@ -50,3 +50,10 @@ My B.Tech CSE coursework at Amrita Vishwa Vidyapeetham, Chennai: DSA, DAA, OOP, 
 | [Machine_Learning_Lab_Activity](Machine_Learning_Lab_Activity) | Linear and logistic regression, decision tree, random forest, SVM, KNN, K-means, PCA |
 | [Machine-Learning](Machine-Learning) | Reports and slides for the machine learning project |
 | [CARE_AVV](CARE_AVV) | Coding practice activity sheets, ACT 1 to ACT 5 |
+
+---
+
+<p align="center">
+  Built by me, <a href="https://github.com/Kavin-JS">Kavin J S</a>.<br>
+  <a href="https://kavinjs.me">Portfolio</a> · <a href="https://www.linkedin.com/in/kavinjs/">LinkedIn</a> · <a href="https://leetcode.com/u/kavinjs/">LeetCode</a> · <a href="mailto:kavinjs.dev@gmail.com">Email</a>
+</p>
