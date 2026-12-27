@@ -54,6 +54,6 @@ This is my B.Tech CSE coursework at Amrita Vishwa Vidyapeetham, Chennai: DSA, DA
 ---
 
 <p align="center">
-  Built by me, <a href="https://github.com/Kavin-JS">Kavin J S</a>.<br>
+  Homework by <a href="https://github.com/Kavin-JS">Kavin J S</a>. The dog ate none of it.<br>
   <a href="https://kavinjs.me">Portfolio</a> · <a href="https://www.linkedin.com/in/kavinjs/">LinkedIn</a> · <a href="https://leetcode.com/u/kavinjs/">LeetCode</a> · <a href="mailto:kavinjs.dev@gmail.com">Email</a>
 </p>
