@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font:13px var(--mono);col
 <header>
 <div>
 <h1>Emergency Response Allocation</h1>
-<p>A web-based simulation for managing and dispatching emergency response units.</p>
+<p>A web simulation for dispatching ambulances to incidents.</p>
 </div>
 <div class="count">Incidents waiting<span id="queue-count">0</span></div>
 </header>
@@ -108,7 +108,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font:13px var(--mono);col
 <ol>
 <li><strong>Report an incident.</strong> Its priority is calculated at once: severity × 5 + victims × 2 + seconds waiting × 0.1.</li>
 <li><strong>Dispatch.</strong> The highest-priority incident gets the first free ambulance.</li>
-<li><strong>Free the unit.</strong> When it is done, enter its ID, for example AMB-1.</li>
+<li><strong>Free the unit.</strong> When an ambulance is done, enter its ID, for example AMB-1.</li>
 </ol>
 <p>Scores update every 3 seconds, and waiting incidents climb the queue on their own.</p>
 </div>
