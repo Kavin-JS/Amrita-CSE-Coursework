@@ -128,7 +128,7 @@ function calcPriority(incident){const timeElapsed=(new Date()-incident.ts)/1000;
 function findMaxPriorityIncident(){if(incidentQueue.length===0)return-1;let maxPrio=-1;let maxIdx=0;for(let i=0;i<incidentQueue.length;i++){const prio=calcPriority(incidentQueue[i]);if(prio>maxPrio){maxPrio=prio;maxIdx=i;}}
 return maxIdx;}
 function render(){if(!incidentList||!unitList)return;incidentList.innerHTML="";unitList.innerHTML="";queueCount.textContent=incidentQueue.length;unitCount.textContent=units.length;const sortedQueue=[...incidentQueue].map(inc=>({...inc,currentPrio:calcPriority(inc)})).sort((a,b)=>b.currentPrio-a.currentPrio);if(sortedQueue.length===0){incidentList.innerHTML="<li>No incidents waiting.</li>";}else{sortedQueue.forEach((inc)=>{const li=document.createElement("li");li.innerHTML=`
-<span class="incident-priority" style="color: ${inc.currentPrio>50?'var(--dispatched-color)':'var(--text-color)'};">Prio: ${inc.currentPrio.toFixed(2)}</span>
+<span class="incident-priority" style="color: ${inc.currentPrio>50?'var(--busy)':'var(--ink)'};">Prio: ${inc.currentPrio.toFixed(2)}</span>
 <span class="incident-desc">(ID-${inc.id}) ${inc.desc} (Sev:${inc.sev}, Vic:${inc.vic})</span>`;incidentList.appendChild(li);});}
 units.forEach((unit)=>{const li=document.createElement("li");if(unit.busy){li.innerHTML=`
 <span>${unit.id}</span>
