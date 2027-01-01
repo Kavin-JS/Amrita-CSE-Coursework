@@ -37,18 +37,19 @@ input{width:150px}
 .f a{font:800 clamp(40px,6vw,88px)/1.05 "Shantell Sans",cursive;text-decoration:none}.f a:hover{color:var(--mark);text-decoration:underline}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-bottom:56px}.nums b{display:block;font:800 clamp(80px,12vw,180px)/1 "Shantell Sans",cursive;color:var(--mark)}
 .solutions h2{color:var(--blue)}.solutions input{width:min(100%,420px);margin-bottom:28px}
-.files{list-style:none;display:flex;flex-wrap:wrap;gap:6px 30px;font:500 clamp(22px,2.6vw,36px)/1.6 "Shantell Sans",cursive;color:var(--blue)}
+.files{list-style:none;display:flex;flex-wrap:wrap;gap:6px 30px;font:500 clamp(21px,2vw,28px)/1.6 "Shantell Sans",cursive;color:var(--blue)}
 .files a{text-decoration:none;display:inline-block}.files a:hover{background:var(--mark);color:var(--ink)}.files li[hidden]{display:none}
 .demo{background:var(--red);color:#fff}.demo .wrap>p{max-width:44ch;font-size:26px;margin-bottom:28px}
 .demo img{width:100%;border:5px solid var(--ink);border-radius:14px}figcaption{margin-top:10px}
 .calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;margin-top:56px;background:var(--paper);color:var(--ink);padding:clamp(22px,4vw,48px);border:5px solid var(--ink);border-radius:18px}
 .calc label{display:flex;justify-content:space-between;font-weight:600;margin-top:16px}.calc input{width:100%;border:0;padding:0;accent-color:var(--red);min-height:44px;background:none}
-.calc output.big{display:block;font-size:clamp(100px,16vw,220px);color:var(--red)}
+.calc output.big{display:block;font-size:clamp(100px,12vw,170px);color:var(--red)}
 .run .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:40px}
 pre{background:var(--ink);color:var(--paper);padding:30px;border-radius:16px;font-size:18px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}
 footer{background:var(--mark);padding:70px 0}footer p{font:800 clamp(44px,6vw,80px) "Shantell Sans",cursive;margin-bottom:20px}
 @media(max-width:860px){.f li,.calc,.run .wrap{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bars{height:280px;gap:3px}.bars b{writing-mode:vertical-rl;font-size:13px}header{padding-inline:16px}.tree .wrap{padding:0 14px}}
+@media(min-width:1000px){.tree .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto auto 1fr;gap:0 56px}.tree h2{grid-column:1/-1}.tree svg{grid-column:2;grid-row:2/5;margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <header>
